@@ -39,6 +39,3 @@ software-dev-playbook/
 
 把整个 `software-dev-playbook/` 目录复制到 DSH 技能目录即可，DSH 会读取其中的 `SKILL.md`。
 
-## 许可
-
-仅供个人使用。
